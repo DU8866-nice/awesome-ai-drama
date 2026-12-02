@@ -90,6 +90,9 @@ categories:
       - repo: looplj/reveric
         zh: "幻界，Agent 驱动的桌面创作工作台，集小说与剧本编辑、分镜画布、3D 导演台和多轨剪辑于一体，模型用自己的 Key 接入。"
         en: "Reveric, an agent-driven desktop workspace combining novel and screenplay editors, a storyboard canvas, a 3D director stage and a multi-track editor, using your own model keys."
+      - repo: anymouschina/TapCanvas
+        zh: "面向 AI 影视和漫剧的 Agent 无限画布，剧本、角色场景、分镜、视频片段到成片都在一张画布上管理，有一键成片模式，可用 Docker 自部署并接入自己的模型 Key。"
+        en: "Agent-driven infinite canvas for AI film and motion comics that keeps script, characters and scenes, storyboards, clips and the final cut on one canvas; includes a one-click film mode and Docker self-hosting with your own model keys."
 
   - id: skills
     zh: "Agent Skills（剧本 · 分镜 · 提示词）"
@@ -191,6 +194,9 @@ categories:
       - repo: MiniMax-AI/MiniMax-H3
         zh: "MiniMax 开放权重的音视频联合生成模型，支持文生视频、首尾帧和参考图 / 视频 / 音频生成，输出带立体声的 4 至 15 秒视频。"
         en: "MiniMax's open-weight audio-video model for text, first/last-frame and reference-driven (image, video, audio) generation of 4-15 s clips with stereo sound."
+      - repo: kandinskylab/kandinsky-6
+        zh: "Kandinsky 6.0 Video，3B 和 29B 两个尺寸的开源音视频联合生成模型，文生或图生 5 秒带同步音频（含口型）的视频，支持 Diffusers 和 ComfyUI。"
+        en: "Kandinsky 6.0 Video, open 3B and 29B models that generate 5-second clips with synchronized audio (including lip sync) from text or an image; works with Diffusers and ComfyUI."
 
   - id: consistency
     zh: "角色一致性与图像生成 / 编辑"
@@ -204,6 +210,12 @@ categories:
       - repo: VectorSpaceLab/OmniGen2
         zh: "统一的多模态生成与编辑模型。"
         en: "Unified multimodal generation and editing model."
+      - repo: MiniMax-AI/MiniMax-H3-Image
+        zh: "MiniMax 开放权重的图像生成与编辑模型，同一个模型支持文生图和最多 16 张参考图的多图编辑，直接输出约 1600 万像素的图，附 ComfyUI 工作流。"
+        en: "MiniMax's open-weight image model for text-to-image and multi-image editing with up to 16 references in one checkpoint, producing roughly 16 MP images; ComfyUI workflows included."
+      - repo: ukr8b3g-cmyk/H3-Character-Sheet-Designer
+        zh: "ComfyUI 节点包，借助 MiniMax H3 的参考图输入，把一张角色图扩展成多视角设定图（头部、全身、服装正背面、手脚等最多 13 个视图）。"
+        en: "ComfyUI node pack that uses MiniMax H3 reference inputs to turn one character image into a turnaround sheet with up to 13 views (head, full body, outfit front and back, hands and feet)."
 
   - id: voice
     zh: "配音 / TTS / 声音克隆"
@@ -247,6 +259,9 @@ categories:
       - repo: Tencent-Hunyuan/AuK
         zh: "腾讯混元 AuK 语音基础模型，零样本和指令式 TTS 之外，还能替换、插入、删除已录台词里的字词，调整语速、音高和情绪，带 ComfyUI 节点。"
         en: "Tencent Hunyuan's AuK speech model: zero-shot and instruction TTS plus editing recorded lines (replace, insert or delete words) and changing pace, pitch and emotion; includes ComfyUI nodes."
+      - repo: inclusionAI/Ming-3.0-tts
+        zh: "Ming-3.0-tts 语音合成模型，支持中英日韩等语言和四川话、粤语，可声音克隆、用文字描述设计音色、按情绪标签合成，tiny 版还能生成多人对话。"
+        en: "Ming-3.0-tts speech models covering Chinese, English, Japanese, Korean and more plus Sichuanese and Cantonese, with voice cloning, voice design from text, emotion tags and multi-speaker dialogue in the tiny model."
 
   - id: lipsync
     zh: "口型同步与对话视频"
@@ -346,6 +361,9 @@ categories:
       - repo: hzwer/Practical-RIFE
         zh: "实用的视频补帧，提升流畅度。"
         en: "Practical frame interpolation for smoother motion."
+      - repo: frankShan001/CutVoke
+        zh: "本地运行的开源剪辑软件（预览版），Claude Code、Codex 等 Agent 可通过 MCP 或 CLI 在多轨时间线上粗剪、加字幕，人再在同一个桌面应用里精修。"
+        en: "Local open-source video editor (preview) where agents such as Claude Code or Codex rough-cut and caption on a multi-track timeline over MCP or CLI, then you refine the edit in the same desktop app."
 
   - id: narration
     zh: "解说、推文与短视频二创"
@@ -393,6 +411,9 @@ categories:
       - repo: Lightricks/ComfyUI-LTXVideo
         zh: "Lightricks 官方 ComfyUI 节点和示例工作流，用于 LTX-2 / LTX-2.3 音视频生成，带姿态、深度、镜头运动等 IC-LoRA 控制和放大模型。"
         en: "Official Lightricks ComfyUI nodes and workflows for LTX-2 / LTX-2.3 audio-video generation, with IC-LoRA controls (pose, depth, camera) and upscalers."
+      - repo: FlashML-org/FreeVideo
+        zh: "在自己电脑上跑 MiniMax H3 的本地方案，以 ComfyUI 插件加桌面安装包提供，按显卡自动选择精度和显存策略，最低约 8 GB 显存（需 RTX 30 系及以上 N 卡，Mac 为预览版）。"
+        en: "Local MiniMax H3 runtime shipped as a ComfyUI plugin plus desktop installers; it picks precision and memory strategy per GPU and runs in about 8 GB of VRAM (NVIDIA RTX 30 series or newer; Mac build in preview)."
 
   - id: prompts
     zh: "提示词与案例库"

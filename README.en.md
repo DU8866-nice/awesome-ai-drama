@@ -88,6 +88,7 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | Free, lightweight AI canvas for drama scripts, characters, storyboards, generation and editing, with ComfyUI, agents and MCP. | 424 | 2026-11 |
 | [novelvids](https://github.com/Anning01/novelvids) | Self-hostable AI drama workspace covering story, character assets, storyboards and generation. | 399 | 2026-11 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film. | 249 | 2026-11 |
+| [TapCanvas](https://github.com/anymouschina/TapCanvas) | Agent-driven infinite canvas for AI film and motion comics that keeps script, characters and scenes, storyboards, clips and the final cut on one canvas; includes a one-click film mode and Docker self-hosting with your own model keys. | - | - |
 
 ## Agent skills (script, storyboard, prompts)
 
@@ -131,6 +132,7 @@ Video models with downloadable weights for local runs or ComfyUI. Without enough
 | [Helios](https://github.com/PKU-YuanGroup/Helios) | Real-time long video generation model. | 2.3k | 2026-11 |
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | Customizable image-to-video model based on HunyuanVideo. | 1.9k | 2026-04 |
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 multimodal video generation model. | 606 | 2026-01 |
+| [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) | Kandinsky 6.0 Video, open 3B and 29B models that generate 5-second clips with synchronized audio (including lip sync) from text or an image; works with Diffusers and ComfyUI. | - | - |
 
 ## Character consistency and image generation
 
@@ -140,6 +142,8 @@ Keeping a character on-model across shots is the hardest part of AI drama. Use t
 |---|---|---:|---|
 | [Qwen-Image](https://github.com/QwenLM/Qwen-Image) | Qwen-Image, strong at complex text rendering and precise editing, good for Chinese text in frame. | 8.5k | 2026-02 |
 | [OmniGen2](https://github.com/VectorSpaceLab/OmniGen2) | Unified multimodal generation and editing model. | 4.1k | 2026-03 |
+| [MiniMax-H3-Image](https://github.com/MiniMax-AI/MiniMax-H3-Image) | MiniMax's open-weight image model for text-to-image and multi-image editing with up to 16 references in one checkpoint, producing roughly 16 MP images; ComfyUI workflows included. | - | - |
+| [H3-Character-Sheet-Designer](https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer) | ComfyUI node pack that uses MiniMax H3 reference inputs to turn one character image into a turnaround sheet with up to 13 views (head, full body, outfit front and back, hands and feet). | - | - |
 
 ## Voice, TTS and voice cloning
 
@@ -159,6 +163,7 @@ Character voices and narration. For multi-speaker dialogue, look at dialogue mod
 | [FireRedTTS3](https://github.com/FireRedTeam/FireRedTTS3) | FireRedTTS3: zero-shot voice cloning in 24 languages and 21 Chinese dialects, plus voice design from text and speech editing in the Instruct model (the README limits cloning to academic research). | 1.7k | 2026-09 |
 | [AuK](https://github.com/Tencent-Hunyuan/AuK) | Tencent Hunyuan's AuK speech model: zero-shot and instruction TTS plus editing recorded lines (replace, insert or delete words) and changing pace, pitch and emotion; includes ComfyUI nodes. | 1.6k | 2026-11 |
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Long-form multi-speaker dialogue synthesis with zero-shot cloning, good for character dialogue. | 1.4k | 2026-11 |
+| [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) | Ming-3.0-tts speech models covering Chinese, English, Japanese, Korean and more plus Sichuanese and Cantonese, with voice cloning, voice design from text, emotion tags and multi-speaker dialogue in the tiny model. | - | - |
 
 ## Lip sync and talking video
 
@@ -206,6 +211,7 @@ The last mile after generation: transcription, translation for overseas release,
 | [SmartSub](https://github.com/buxuku/SmartSub) | Desktop app to transcribe, translate, dub and burn subtitles. | 6.2k | 2026-11 |
 | [SeedVR](https://github.com/ByteDance-Seed/SeedVR) | ByteDance SeedVR and SeedVR2, diffusion-based video restoration and upscaling. | 1.5k | 2026-01 |
 | [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | Practical frame interpolation for smoother motion. | 1.1k | 2026-08 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Local open-source video editor (preview) where agents such as Claude Code or Codex rough-cut and caption on a multi-track timeline over MCP or CLI, then you refine the edit in the same desktop app. | - | - |
 
 ## Narration, novel promos and short video
 
@@ -231,6 +237,7 @@ The core of most local setups; nearly every open video, voice and lip-sync model
 | [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | Common video nodes for loading, combining and exporting. | 1.9k | 2026-11 |
 | [ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | Frame interpolation nodes for ComfyUI. | 1.1k | 2026-03 |
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) 🆕 | Local short-drama workspace plugin for ComfyUI with long-video generation. | 744 | 2026-11 |
+| [FreeVideo](https://github.com/FlashML-org/FreeVideo) | Local MiniMax H3 runtime shipped as a ComfyUI plugin plus desktop installers; it picks precision and memory strategy per GPU and runs in about 8 GB of VRAM (NVIDIA RTX 30 series or newer; Mac build in preview). | - | - |
 
 ## Prompt and case libraries
 
