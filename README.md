@@ -99,12 +99,12 @@ flowchart TB
 | [shuohao-skills](https://github.com/eternityspring/shuohao-skills) | AI 短剧制作 Skill：拆角色、排大纲、出场景与道具设定、写剧本、切分镜。 | 7.4k | 2026-11 |
 | [drama-skills](https://github.com/zenstory-ai/drama-skills) | 小说改剧本、角色三视图、分镜脚本、生图生视频提示词和成片审片。 | 5.2k | 2026-11 |
 | [seedance2-skill](https://github.com/dexhunter/seedance2-skill) | 为 Seedance 2.0 写出高质量视频提示词的 Skill。 | 4.6k | 2026-09 |
-| [manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 漫剧全流程套装：1 个总控 + 12 个子技能，覆盖素材、剧本、资产、分镜和质检。 | 3.5k | 2026-11 |
+| [manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | 漫剧全流程套装：一个总控技能调度多个子技能，覆盖画风设定、剧本、资产、分镜、提示词和质检。 | 3.5k | 2026-11 |
 | [seedance-prompt-skill](https://github.com/songguoxs/seedance-prompt-skill) | 生成 Seedance 2.0 视频提示词的 Skill。 | 3.0k | 2026-02 |
 | [Seedance2-Storyboard-Generator](https://github.com/liangdabiao/Seedance2-Storyboard-Generator) | 把小说或故事转成多集视频剧本和分镜，针对 Seedance 2.0 设计。 | 3.0k | 2026-11 |
 | [short-drama](https://github.com/0xsline/short-drama) | 短剧剧本创作 Skill，从选题立项、分集撰写到质量自检、合规审核和出海。 | 1.7k | 2026-04 |
 | [ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) 🆕 | 21 个题材的 AI 漫剧全流程 Skill，一句点子生成企划、资产提示词、分集剧本、分镜和视频提示词。 | 1.1k | 2026-11 |
-| [short-drama-factory](https://github.com/lixiaoxiao9888-create/short-drama-factory) | 面向抖音 / 红果的工业化短剧编剧系统，网文或创意改成 30 至 100 集剧本。 | 720 | 2026-11 |
+| [short-drama-factory](https://github.com/lixiaoxiao9888-create/short-drama-factory) | 面向抖音 / 红果的工业化短剧编剧系统，把一句创意或一部网文改成 60 至 100 集的分集剧本。 | 720 | 2026-11 |
 | [screen-creative-skills](https://github.com/VanGong1999/screen-creative-skills) | 31 个影视策划与评估 Skill：IP 改编、题材提炼、人物小传、拉片分析、大纲生成。 | 531 | 2026-11 |
 | [OnlyShot](https://github.com/A-cat-with-carrots/OnlyShot) | 一句话 → 剧本、分镜、分镜图、视频、剪辑五步出短剧，集成即梦 / Seedance。 | 432 | 2026-11 |
 | [Micro-Drama-Skills](https://github.com/zhaihao118/Micro-Drama-Skills) | 用 Claude Skills 串起剧本、角色设计、分镜生成到视频提交的短剧自动化流程。 | 347 | 2026-02 |
@@ -181,13 +181,12 @@ flowchart TB
 
 | 项目 | 说明 | ⭐ | 最近更新 |
 |---|---|---:|---|
-| [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | 本地音乐生成模型，支持 Mac、AMD、Intel 和 CUDA。 | 15.2k | 2026-11 |
-| [YuE](https://github.com/multimodal-art-projection/YuE) | YuE 完整歌曲生成，支持翻唱和音乐编辑。 | 13.8k | 2026-11 |
+| [YuE](https://github.com/multimodal-art-projection/YuE) | YuE / YuE2 整首歌曲生成，支持零样本翻唱和音乐编辑。 | 13.8k | 2026-11 |
 | [ace-step-ui](https://github.com/fspecii/ace-step-ui) | ACE-Step 1.5 的图形界面，免费本地生成音乐。 | 5.3k | 2026-06 |
 | [heartlib](https://github.com/HeartMuLa/heartlib) | HeartMuLa 开源音乐生成模型。 | 3.8k | 2026-11 |
-| [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) 💤 | 快速的端到端整首歌曲生成。 | 2.4k | 2025-11 |
 | [MMAudio](https://github.com/hkchengrex/MMAudio) | 根据视频生成匹配的音频。 | 2.3k | 2026-02 |
 | [ThinkSound](https://github.com/QwenAudio/ThinkSound) | 通义 ThinkSound，用思维链从任意模态生成音频，可给画面配音效。 | 1.4k | 2026-04 |
+| [ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | 本地音乐生成模型，支持 Mac、AMD、Intel 和 CUDA。 | - | - |
 
 ## 剪辑、字幕与后期
 

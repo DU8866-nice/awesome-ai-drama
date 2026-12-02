@@ -99,12 +99,12 @@ Skill packs for Claude Code, Codex, DeepSeek Harness and similar agents, for peo
 | [shuohao-skills](https://github.com/eternityspring/shuohao-skills) | Short-drama skills for character bibles, adaptation outlines, art bibles, screenplays and storyboards. | 7.4k | 2026-11 |
 | [drama-skills](https://github.com/zenstory-ai/drama-skills) | Novel-to-script, character turnarounds, shot lists, generation prompts and final-cut review. | 5.2k | 2026-11 |
 | [seedance2-skill](https://github.com/dexhunter/seedance2-skill) | Skill for writing strong Seedance 2.0 video prompts. | 4.6k | 2026-09 |
-| [manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Manga-drama suite with one director skill and 12 sub-skills for research, script, assets, shots and QA. | 3.5k | 2026-11 |
+| [manju-laoli-skill](https://github.com/lixiaoxiao9888-create/manju-laoli-skill) | Manga-drama suite where one director skill coordinates sub-skills for style, script, assets, shots, prompts and QA. | 3.5k | 2026-11 |
 | [seedance-prompt-skill](https://github.com/songguoxs/seedance-prompt-skill) | Skill that writes Seedance 2.0 video prompts. | 3.0k | 2026-02 |
 | [Seedance2-Storyboard-Generator](https://github.com/liangdabiao/Seedance2-Storyboard-Generator) | Turns novels and stories into multi-episode scripts and storyboards designed for Seedance 2.0. | 3.0k | 2026-11 |
 | [short-drama](https://github.com/0xsline/short-drama) | Short-drama screenwriting skill from concept and episodes to self-review, compliance and overseas release. | 1.7k | 2026-04 |
 | [ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) 🆕 | AI manga-drama skills across 21 genres, from one idea to plan, asset prompts, episodes, shots and video prompts. | 1.1k | 2026-11 |
-| [short-drama-factory](https://github.com/lixiaoxiao9888-create/short-drama-factory) | Industrial short-drama screenwriting system that turns an idea or web novel into a 30 to 100 episode script. | 720 | 2026-11 |
+| [short-drama-factory](https://github.com/lixiaoxiao9888-create/short-drama-factory) | Industrial short-drama screenwriting system that turns an idea or web novel into a 60 to 100 episode script. | 720 | 2026-11 |
 | [screen-creative-skills](https://github.com/VanGong1999/screen-creative-skills) | 31 film and TV development skills for IP adaptation, premise, character bios, breakdowns and outlines. | 531 | 2026-11 |
 | [OnlyShot](https://github.com/A-cat-with-carrots/OnlyShot) | Five-step short-drama pipeline (script, shots, frames, video, edit) integrated with Jimeng and Seedance. | 432 | 2026-11 |
 | [Micro-Drama-Skills](https://github.com/zhaihao118/Micro-Drama-Skills) | Claude Skills that automate a micro-drama workflow from script and characters to storyboards and video jobs. | 347 | 2026-02 |
@@ -181,13 +181,12 @@ Score, theme songs and Foley. MMAudio and ThinkSound generate sound effects from
 
 | Project | Description | ⭐ | Last update |
 |---|---|---:|---|
-| [ACE-Step-1.5](https://github.com/ace-step/ACE-Step-1.5) | Local music generation model for Mac, AMD, Intel and CUDA. | 15.2k | 2026-11 |
-| [YuE](https://github.com/multimodal-art-projection/YuE) | YuE full-song generation with covers and music editing. | 13.8k | 2026-11 |
+| [YuE](https://github.com/multimodal-art-projection/YuE) | YuE and YuE2 full-song generation with zero-shot covers and music editing. | 13.8k | 2026-11 |
 | [ace-step-ui](https://github.com/fspecii/ace-step-ui) | Desktop UI for ACE-Step 1.5, free local music generation. | 5.3k | 2026-06 |
 | [heartlib](https://github.com/HeartMuLa/heartlib) | HeartMuLa open music generation model. | 3.8k | 2026-11 |
-| [DiffRhythm](https://github.com/ASLP-lab/DiffRhythm) 💤 | Fast end-to-end full-length song generation. | 2.4k | 2025-11 |
 | [MMAudio](https://github.com/hkchengrex/MMAudio) | Video-to-audio synthesis. | 2.3k | 2026-02 |
 | [ThinkSound](https://github.com/QwenAudio/ThinkSound) | ThinkSound, chain-of-thought audio generation from any modality, including video. | 1.4k | 2026-04 |
+| [ACE-Step-1.5](https://github.com/ACE-Music/ACE-Step-1.5) | Local music generation model for Mac, AMD, Intel and CUDA. | - | - |
 
 ## Editing, subtitles and post-production
 

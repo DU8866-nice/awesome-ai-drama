@@ -116,8 +116,8 @@ categories:
         zh: "把小说或故事转成多集视频剧本和分镜，针对 Seedance 2.0 设计。"
         en: "Turns novels and stories into multi-episode scripts and storyboards designed for Seedance 2.0."
       - repo: lixiaoxiao9888-create/manju-laoli-skill
-        zh: "漫剧全流程套装：1 个总控 + 12 个子技能，覆盖素材、剧本、资产、分镜和质检。"
-        en: "Manga-drama suite with one director skill and 12 sub-skills for research, script, assets, shots and QA."
+        zh: "漫剧全流程套装：一个总控技能调度多个子技能，覆盖画风设定、剧本、资产、分镜、提示词和质检。"
+        en: "Manga-drama suite where one director skill coordinates sub-skills for style, script, assets, shots, prompts and QA."
       - repo: 0xsline/short-drama
         zh: "短剧剧本创作 Skill，从选题立项、分集撰写到质量自检、合规审核和出海。"
         en: "Short-drama screenwriting skill from concept and episodes to self-review, compliance and overseas release."
@@ -125,8 +125,8 @@ categories:
         zh: "21 个题材的 AI 漫剧全流程 Skill，一句点子生成企划、资产提示词、分集剧本、分镜和视频提示词。"
         en: "AI manga-drama skills across 21 genres, from one idea to plan, asset prompts, episodes, shots and video prompts."
       - repo: lixiaoxiao9888-create/short-drama-factory
-        zh: "面向抖音 / 红果的工业化短剧编剧系统，网文或创意改成 30 至 100 集剧本。"
-        en: "Industrial short-drama screenwriting system that turns an idea or web novel into a 30 to 100 episode script."
+        zh: "面向抖音 / 红果的工业化短剧编剧系统，把一句创意或一部网文改成 60 至 100 集的分集剧本。"
+        en: "Industrial short-drama screenwriting system that turns an idea or web novel into a 60 to 100 episode script."
       - repo: VanGong1999/screen-creative-skills
         zh: "31 个影视策划与评估 Skill：IP 改编、题材提炼、人物小传、拉片分析、大纲生成。"
         en: "31 film and TV development skills for IP adaptation, premise, character bios, breakdowns and outlines."
@@ -285,21 +285,18 @@ categories:
     zh_intro: "背景音乐、主题曲和拟音音效。MMAudio、ThinkSound 可以直接根据画面生成音效。"
     en_intro: "Score, theme songs and Foley. MMAudio and ThinkSound generate sound effects from the video itself."
     items:
-      - repo: ace-step/ACE-Step-1.5
+      - repo: ACE-Music/ACE-Step-1.5
         zh: "本地音乐生成模型，支持 Mac、AMD、Intel 和 CUDA。"
         en: "Local music generation model for Mac, AMD, Intel and CUDA."
       - repo: multimodal-art-projection/YuE
-        zh: "YuE 完整歌曲生成，支持翻唱和音乐编辑。"
-        en: "YuE full-song generation with covers and music editing."
+        zh: "YuE / YuE2 整首歌曲生成，支持零样本翻唱和音乐编辑。"
+        en: "YuE and YuE2 full-song generation with zero-shot covers and music editing."
       - repo: fspecii/ace-step-ui
         zh: "ACE-Step 1.5 的图形界面，免费本地生成音乐。"
         en: "Desktop UI for ACE-Step 1.5, free local music generation."
       - repo: HeartMuLa/heartlib
         zh: "HeartMuLa 开源音乐生成模型。"
         en: "HeartMuLa open music generation model."
-      - repo: ASLP-lab/DiffRhythm
-        zh: "快速的端到端整首歌曲生成。"
-        en: "Fast end-to-end full-length song generation."
       - repo: hkchengrex/MMAudio
         zh: "根据视频生成匹配的音频。"
         en: "Video-to-audio synthesis."
