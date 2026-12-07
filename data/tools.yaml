@@ -263,6 +263,10 @@ categories:
         zh: "Ming-3.0-tts 语音合成模型，支持中英日韩等语言和四川话、粤语，可声音克隆、用文字描述设计音色、按情绪标签合成，tiny 版还能生成多人对话。"
         en: "Ming-3.0-tts speech models covering Chinese, English, Japanese, Korean and more plus Sichuanese and Cantonese, with voice cloning, voice design from text, emotion tags and multi-speaker dialogue in the tiny model."
 
+      - repo: hehehai/AudioSmith
+        zh: "开源免费的 macOS Apple Silicon 本地文本转语音（TTS）与声音克隆桌面应用，全程离线生成旁白与角色配音。"
+        en: "Open-source offline macOS text-to-speech and voice cloning desktop app for Apple Silicon, built for local narration and character dubbing."
+
   - id: lipsync
     zh: "口型同步与对话视频"
     en: "Lip sync and talking video"
