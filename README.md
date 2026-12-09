@@ -67,7 +67,7 @@ flowchart TB
 | [ArcReel](https://github.com/ArcReel/ArcReel) | Agent 驱动、可自部署的视频工作台，把小说和剧本转成角色、场景、道具资产、分镜、视频和剪映草稿，带跨镜头一致性和费用追踪。 | 7.3k | 2026-12 |
 | [printfilm](https://github.com/yi1108/printfilm) 🆕 | AI 短视频营销与 AI 短剧创作平台。 | 7.1k | 2026-12 |
 | [dramaclaw](https://github.com/dramaclaw/dramaclaw) | 通用 AIGC 视频引擎，剧本到成片一条流水线，漫剧、广告、电商视频都能做。 | 6.6k | 2026-12 |
-| [moyin-creator](https://github.com/MemeCalculate/moyin-creator) | 桌面端 AI 影视 / 短剧制作工具：剧本解析、角色设定绑定参考图、带镜头参数的分镜，批量出图出视频，支持 Seedance 2.0 多参考生成。 | 4.9k | 2026-12 |
+| [moyin-creator](https://github.com/MemeCalculate/moyin-creator) | 桌面端 AI 影视 / 短剧制作工具：剧本解析、角色设定绑定参考图、带镜头参数的分镜，批量出图出视频，已接入 Seedance 2.5。 | 4.9k | 2026-12 |
 | [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | 本地运行的 AI 短剧 / 漫剧生成工具，故事 → 分镜 → 视频，数据不出本机，已接入 Seedance 2。 | 2.6k | 2026-12 |
 | [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | 一站式 AI 短剧 / 漫剧导演平台，采用 Script-to-Asset-to-Keyframe 工作流控制角色一致性和镜头运动。 | 2.5k | 2026-11 |
 | [open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas) | 影策，面向 AI 影视创作的无限画布工作台，管理剧本、角色场景和结构化分镜，带 3D 预演、多模态生成、素材库和时间线剪辑。 | 2.2k | 2026-12 |
@@ -125,7 +125,7 @@ flowchart TB
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | 腾讯混元视频生成框架。 | 12.9k | 2026-10 |
 | [MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3) | MiniMax 开放权重的音视频联合生成模型，支持文生视频、首尾帧和参考图 / 视频 / 音频生成，输出带立体声的 4 至 15 秒视频。 | 12.5k | 2026-10 |
 | [LTX-Video](https://github.com/Lightricks/LTX-Video) | LTX-Video，速度快的开源视频模型。 | 11.6k | 2026-11 |
-| [LTX-2](https://github.com/Lightricks/LTX-2) | LTX-2 音视频联合生成模型，附 LoRA 训练工具。 | 10.5k | 2026-11 |
+| [LTX-2](https://github.com/Lightricks/LTX-2) | LTX-2 系列音视频联合生成模型（当前推荐 LTX-2.5），含对白重配（DubIt）、片段重生成（Retake）等管线，附 LoRA / IC-LoRA 训练工具。 | 10.5k | 2026-11 |
 | [SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) | 昆仑天工 SkyReels-V2，支持无限时长的影视级视频生成。 | 7.9k | 2026-01 |
 | [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | 混元视频 1.5，轻量版视频生成模型。 | 4.6k | 2026-04 |
 | [MAGI-1](https://github.com/SandAI-org/MAGI-1) | 自回归大规模视频生成，可逐段续写。 | 3.8k | 2026-06 |

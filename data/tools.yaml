@@ -82,8 +82,8 @@ categories:
         zh: "由 Codex、Claude Code 驱动的影像智能体，管理章节与分镜规划、角色场景道具资产，直到成片。"
         en: "Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film."
       - repo: MemeCalculate/moyin-creator
-        zh: "桌面端 AI 影视 / 短剧制作工具：剧本解析、角色设定绑定参考图、带镜头参数的分镜，批量出图出视频，支持 Seedance 2.0 多参考生成。"
-        en: "Desktop app for AI film and short-drama production: script parsing, character bibles with reference images, storyboards with camera settings and batch image/video generation, with Seedance 2.0 multi-reference support."
+        zh: "桌面端 AI 影视 / 短剧制作工具：剧本解析、角色设定绑定参考图、带镜头参数的分镜，批量出图出视频，已接入 Seedance 2.5。"
+        en: "Desktop app for AI film and short-drama production: script parsing, character bibles with reference images, storyboards with camera settings and batch image/video generation, with Seedance 2.5 support."
       - repo: ddcat-ai/open-ai-canvas
         zh: "影策，面向 AI 影视创作的无限画布工作台，管理剧本、角色场景和结构化分镜，带 3D 预演、多模态生成、素材库和时间线剪辑。"
         en: "Yingce, an infinite-canvas workspace for AI film and drama with scripts, characters, structured storyboards, 3D previs, multimodal generation, an asset library and timeline editing."
@@ -171,8 +171,8 @@ categories:
         zh: "LTX-Video，速度快的开源视频模型。"
         en: "LTX-Video, a fast open video model."
       - repo: Lightricks/LTX-2
-        zh: "LTX-2 音视频联合生成模型，附 LoRA 训练工具。"
-        en: "LTX-2 audio-video model with an official LoRA trainer."
+        zh: "LTX-2 系列音视频联合生成模型（当前推荐 LTX-2.5），含对白重配（DubIt）、片段重生成（Retake）等管线，附 LoRA / IC-LoRA 训练工具。"
+        en: "LTX-2 family audio-video models (LTX-2.5 recommended) with pipelines for dialogue re-dubbing (DubIt) and section retakes, plus a LoRA / IC-LoRA trainer."
       - repo: SkyworkAI/SkyReels-V2
         zh: "昆仑天工 SkyReels-V2，支持无限时长的影视级视频生成。"
         en: "SkyReels-V2, an infinite-length film generation model."

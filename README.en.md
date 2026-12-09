@@ -67,7 +67,7 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [ArcReel](https://github.com/ArcReel/ArcReel) | Self-hosted, agent-driven workspace that turns novels and scripts into assets, storyboards, videos and CapCut drafts, with cross-shot consistency and cost tracking. | 7.3k | 2026-12 |
 | [printfilm](https://github.com/yi1108/printfilm) 🆕 | Platform for AI short-video marketing and AI short-drama creation. | 7.1k | 2026-12 |
 | [dramaclaw](https://github.com/dramaclaw/dramaclaw) | General-purpose AIGC video engine with one pipeline from script to film, for dramas, ads and product videos. | 6.6k | 2026-12 |
-| [moyin-creator](https://github.com/MemeCalculate/moyin-creator) | Desktop app for AI film and short-drama production: script parsing, character bibles with reference images, storyboards with camera settings and batch image/video generation, with Seedance 2.0 multi-reference support. | 4.9k | 2026-12 |
+| [moyin-creator](https://github.com/MemeCalculate/moyin-creator) | Desktop app for AI film and short-drama production: script parsing, character bibles with reference images, storyboards with camera settings and batch image/video generation, with Seedance 2.5 support. | 4.9k | 2026-12 |
 | [LocalMiniDrama](https://github.com/xuanyustudio/LocalMiniDrama) | Local-first AI drama maker, story to storyboard to video with data kept on your machine; supports Seedance 2. | 2.6k | 2026-12 |
 | [BigBanana-AI-Director](https://github.com/shuyu-labs/BigBanana-AI-Director) | AI drama director platform built on a Script-to-Asset-to-Keyframe workflow for consistent characters, scenes and camera moves. | 2.5k | 2026-11 |
 | [open-ai-canvas](https://github.com/ddcat-ai/open-ai-canvas) | Yingce, an infinite-canvas workspace for AI film and drama with scripts, characters, structured storyboards, 3D previs, multimodal generation, an asset library and timeline editing. | 2.2k | 2026-12 |
@@ -125,7 +125,7 @@ Video models with downloadable weights for local runs or ComfyUI. Without enough
 | [HunyuanVideo](https://github.com/Tencent-Hunyuan/HunyuanVideo) | Tencent Hunyuan video generation framework. | 12.9k | 2026-10 |
 | [MiniMax-H3](https://github.com/MiniMax-AI/MiniMax-H3) | MiniMax's open-weight audio-video model for text, first/last-frame and reference-driven (image, video, audio) generation of 4-15 s clips with stereo sound. | 12.5k | 2026-10 |
 | [LTX-Video](https://github.com/Lightricks/LTX-Video) | LTX-Video, a fast open video model. | 11.6k | 2026-11 |
-| [LTX-2](https://github.com/Lightricks/LTX-2) | LTX-2 audio-video model with an official LoRA trainer. | 10.5k | 2026-11 |
+| [LTX-2](https://github.com/Lightricks/LTX-2) | LTX-2 family audio-video models (LTX-2.5 recommended) with pipelines for dialogue re-dubbing (DubIt) and section retakes, plus a LoRA / IC-LoRA trainer. | 10.5k | 2026-11 |
 | [SkyReels-V2](https://github.com/SkyworkAI/SkyReels-V2) | SkyReels-V2, an infinite-length film generation model. | 7.9k | 2026-01 |
 | [HunyuanVideo-1.5](https://github.com/Tencent-Hunyuan/HunyuanVideo-1.5) | HunyuanVideo-1.5, a lightweight video model. | 4.6k | 2026-04 |
 | [MAGI-1](https://github.com/SandAI-org/MAGI-1) | Autoregressive large-scale video generation that extends clip by clip. | 3.8k | 2026-06 |
