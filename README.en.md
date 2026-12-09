@@ -89,6 +89,7 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | Free, lightweight AI canvas for drama scripts, characters, storyboards, generation and editing, with ComfyUI, agents and MCP. | 447 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | Self-hostable AI drama workspace covering story, character assets, storyboards and generation. | 409 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film. | 253 | 2026-11 |
+| [director-desk](https://github.com/mangfufu/director-desk) | 3D previs tool for AI short dramas: block out sets and actor movement with grey-box assets, design multi-camera paths, dolly zooms and handheld shake, and batch-export reference videos with per-scene video prompts; a built-in assistant or an MCP agent can edit the project. | - | - |
 
 ## Agent skills (script, storyboard, prompts)
 
@@ -111,6 +112,7 @@ Skill packs for Claude Code, Codex, DeepSeek Harness and similar agents, for peo
 | [Micro-Drama-Skills](https://github.com/zhaihao118/Micro-Drama-Skills) | Claude Skills that automate a micro-drama workflow from script and characters to storyboards and video jobs. | 348 | 2026-02 |
 | [story-shot-agent](https://github.com/neopen/story-shot-agent) | Agent that splits any script into shots and writes consistent text-to-video prompts across them. | 253 | 2026-12 |
 | [Wan-skills](https://github.com/Wan-Video/Wan-skills) | Official Wan agent skills for calling Wan generation from your agent. | 81 | 2026-04 |
+| [oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | DeepSeek Harness plugin whose drama workbench keeps per-episode script, visual bible, shot list and image/video prompts, arranges references, keyframes and clips on an infinite canvas, and with your keys calls Seedance, MiniMax H3 and other APIs to generate and assemble the cut; also has novel, novel-to-game and video-recap workbenches. | - | - |
 
 ## Open video generation models
 
@@ -133,6 +135,8 @@ Video models with downloadable weights for local runs or ComfyUI. Without enough
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | Customizable image-to-video model based on HunyuanVideo. | 1.9k | 2026-04 |
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 multimodal video generation model. | 613 | 2026-01 |
 | [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) 🆕 | Kandinsky 6.0 Video, open 3B and 29B models that generate 5-second clips with synchronized audio (including lip sync) from text or an image; works with Diffusers and ComfyUI. | 351 | 2026-12 |
+| [MovieRoll](https://github.com/Tencent-Hunyuan/MovieRoll) | Tencent Hunyuan's MovieRoll, a long-video framework built on HunyuanVideo-1.5 that renders up to about 60 seconds of 480p footage in one continuous shot from a single prompt or an ordered list of event prompts (T2V and I2V); full inference needs about 96 GB of VRAM, with no consumer-GPU or ComfyUI support yet. | - | - |
+| [hyperflow-h3-flash](https://github.com/Video-Rebirth/hyperflow-h3-flash) | HyperFlow H3 Flash, a MiniMax H3 compressed to about 14B parameters that renders video with stereo audio in 4 to 8 steps from text, first/last frames or references; ships INT8 and GGUF weights (Q4 about 9 GB, runs on 24 GB GPUs) and ComfyUI nodes, under the MiniMax H3 Community License. | - | - |
 
 ## Character consistency and image generation
 
@@ -164,6 +168,7 @@ Character voices and narration. For multi-speaker dialogue, look at dialogue mod
 | [AuK](https://github.com/Tencent-Hunyuan/AuK) | Tencent Hunyuan's AuK speech model: zero-shot and instruction TTS plus editing recorded lines (replace, insert or delete words) and changing pace, pitch and emotion; includes ComfyUI nodes. | 1.6k | 2026-12 |
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Long-form multi-speaker dialogue synthesis with zero-shot cloning, good for character dialogue. | 1.4k | 2026-12 |
 | [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) 🆕 | Ming-3.0-tts speech models covering Chinese, English, Japanese, Korean and more plus Sichuanese and Cantonese, with voice cloning, voice design from text, emotion tags and multi-speaker dialogue in the tiny model. | 706 | 2026-11 |
+| [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) | Zyphra's ZONOS3-Mini multilingual TTS covering 43 languages including Mandarin, with zero-shot voice cloning and control over emotion, accent, pace and word emphasis; runs locally via PyTorch, MLX, ggml or in-browser WebGPU. | - | - |
 
 ## Lip sync and talking video
 
@@ -238,6 +243,7 @@ The core of most local setups; nearly every open video, voice and lip-sync model
 | [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | Common video nodes for loading, combining and exporting. | 2.0k | 2026-11 |
 | [ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | Frame interpolation nodes for ComfyUI. | 1.1k | 2026-03 |
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) 🆕 | Local short-drama workspace plugin for ComfyUI with long-video generation. | 778 | 2026-11 |
+| [ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) | ComfyUI nodes that track small faces in MiniMax H3 video frame by frame, crop and regenerate them with H3, then composite them back to fix faces in wide and distant shots. | - | - |
 
 ## Prompt and case libraries
 
@@ -248,6 +254,7 @@ Copy what already works.
 | [awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | Copy-ready prompts for leading image and video models, with real outputs and sources. | 3.7k | 2026-12 |
 | [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) | High-fidelity Seedance 2.0 prompts and resources for film, anime and ads. | 2.9k | 2026-12 |
 | [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | Source-traced Seedance prompt library with cross-model retests and templates in three languages. | 2.8k | 2026-12 |
+| [rea-video](https://github.com/JuneYaooo/rea-video) | Breaks any video down shot by shot, judging whether each shot was filmed, AI-generated or built in code, reverse-engineers prompts for AI shots and drafts a remake plan, with an HTML report and an agent-readable VIDEO.md; the README asks users to learn the structure rather than reuse others' footage. | - | - |
 
 ## Commercial models and platforms (not open source)
 

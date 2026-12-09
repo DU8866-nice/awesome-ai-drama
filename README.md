@@ -89,6 +89,7 @@ flowchart TB
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | 免费轻量的 AI 无限画布，支持短剧剧本、角色、分镜、出图出视频和剪辑，集成 ComfyUI、Agent、MCP。 | 447 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | AI 漫剧与短剧创作工作台，覆盖故事创作、角色资产、分镜和出图出视频，支持本地部署。 | 409 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | 由 Codex、Claude Code 驱动的影像智能体，管理章节与分镜规划、角色场景道具资产，直到成片。 | 253 | 2026-11 |
+| [director-desk](https://github.com/mangfufu/director-desk) | AI 短剧三维预演工具：用白模搭场景、安排角色走位、设计多机位路径和希区柯克变焦、手持抖动等运镜，批量导出参考视频和每场的视频提示词，内置 AI 助手，也能让 MCP Agent 直接改工程。 | - | - |
 
 ## Agent Skills（剧本 · 分镜 · 提示词）
 
@@ -111,6 +112,7 @@ flowchart TB
 | [Micro-Drama-Skills](https://github.com/zhaihao118/Micro-Drama-Skills) | 用 Claude Skills 串起剧本、角色设计、分镜生成到视频提交的短剧自动化流程。 | 348 | 2026-02 |
 | [story-shot-agent](https://github.com/neopen/story-shot-agent) | 剧本分镜智能体，把任意格式剧本拆成镜头片段并生成跨片段一致的视频提示词。 | 253 | 2026-12 |
 | [Wan-skills](https://github.com/Wan-Video/Wan-skills) | 万相官方 Agent Skills，让智能体直接调用 Wan 的生成能力。 | 81 | 2026-04 |
+| [oh-story-dsh](https://github.com/zenstory-ai/oh-story-dsh) | DeepSeek Harness 创作插件，短剧漫剧工作台按集维护剧本、视觉设定、分镜和图片 / 视频提示词，在无限画布上管理参考图、关键帧和片段，配好 Key 后可调用 Seedance、MiniMax H3 等接口生成并合成成片；另有网文、小说改游戏和视频解说工作台。 | - | - |
 
 ## 开源视频生成模型
 
@@ -133,6 +135,8 @@ flowchart TB
 | [HunyuanVideo-I2V](https://github.com/Tencent-Hunyuan/HunyuanVideo-I2V) | 基于混元视频的可定制图生视频模型。 | 1.9k | 2026-04 |
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 多模态视频生成模型。 | 613 | 2026-01 |
 | [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) 🆕 | Kandinsky 6.0 Video，3B 和 29B 两个尺寸的开源音视频联合生成模型，文生或图生 5 秒带同步音频（含口型）的视频，支持 Diffusers 和 ComfyUI。 | 351 | 2026-12 |
+| [MovieRoll](https://github.com/Tencent-Hunyuan/MovieRoll) | 腾讯混元 MovieRoll 长视频生成框架，基于混元视频 1.5，用一条提示词或按顺序排列的多个事件提示词在一个连续镜头里生成最长约 60 秒的 480p 视频，支持文生和图生视频；完整推理约需 96 GB 显存，暂不支持消费级显卡和 ComfyUI。 | - | - |
+| [hyperflow-h3-flash](https://github.com/Video-Rebirth/hyperflow-h3-flash) | HyperFlow H3 Flash，把 MiniMax H3 压缩到约 14B 参数，4 至 8 步生成带立体声的视频，支持文生、首尾帧和多参考生成；提供 INT8 和 GGUF 权重（Q4 约 9 GB，24 GB 显卡可跑）和 ComfyUI 节点，权重沿用 MiniMax H3 社区许可。 | - | - |
 
 ## 角色一致性与图像生成 / 编辑
 
@@ -164,6 +168,7 @@ flowchart TB
 | [AuK](https://github.com/Tencent-Hunyuan/AuK) | 腾讯混元 AuK 语音基础模型，零样本和指令式 TTS 之外，还能替换、插入、删除已录台词里的字词，调整语速、音高和情绪，带 ComfyUI 节点。 | 1.6k | 2026-12 |
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | 多说话人长对话合成，零样本克隆，适合角色对白。 | 1.4k | 2026-12 |
 | [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) 🆕 | Ming-3.0-tts 语音合成模型，支持中英日韩等语言和四川话、粤语，可声音克隆、用文字描述设计音色、按情绪标签合成，tiny 版还能生成多人对话。 | 706 | 2026-11 |
+| [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) | Zyphra 的 ZONOS3-Mini 多语种 TTS，覆盖含中文在内的 43 种语言，零样本声音克隆，可调情绪、口音、语速和逐词重音，提供 PyTorch、MLX、ggml 和浏览器 WebGPU 等本地运行方式。 | - | - |
 
 ## 口型同步与对话视频
 
@@ -238,6 +243,7 @@ flowchart TB
 | [ComfyUI-VideoHelperSuite](https://github.com/Kosinkadink/ComfyUI-VideoHelperSuite) | 视频加载、合成、导出等常用视频节点。 | 2.0k | 2026-11 |
 | [ComfyUI-Frame-Interpolation](https://github.com/Fannovel16/ComfyUI-Frame-Interpolation) | ComfyUI 补帧节点。 | 1.1k | 2026-03 |
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) 🆕 | ComfyUI 本地短剧工作台插件，支持长视频生成。 | 778 | 2026-11 |
+| [ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) | ComfyUI 节点包，逐帧跟踪 MiniMax H3 视频里的小脸，裁切放大后用 H3 重绘再贴回原片，改善远景、全景镜头里的人脸质量。 | - | - |
 
 ## 提示词与案例库
 
@@ -248,6 +254,7 @@ flowchart TB
 | [awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | 主流图像 / 视频模型的可复制提示词，附真实输出和出处。 | 3.7k | 2026-12 |
 | [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) | Seedance 2.0 高质量提示词与资源，覆盖电影、动漫、广告等场景。 | 2.9k | 2026-12 |
 | [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | 有出处可查的 Seedance 提示词库，带跨模型复测和模板，中英日三语。 | 2.8k | 2026-12 |
+| [rea-video](https://github.com/JuneYaooo/rea-video) | 逐镜头拆解任意视频，判断每个镜头是实拍、AI 生成还是代码制作，为 AI 镜头反推提示词并给出复刻方案，输出 HTML 报告和供 Agent 读取的 VIDEO.md；README 提醒只学结构，不要搬运他人素材。 | - | - |
 
 ## 商用模型与平台（非开源）
 
