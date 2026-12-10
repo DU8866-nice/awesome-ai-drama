@@ -278,6 +278,10 @@ categories:
         zh: "Zyphra 的 ZONOS3-Mini 多语种 TTS，覆盖含中文在内的 43 种语言，零样本声音克隆，可调情绪、口音、语速和逐词重音，提供 PyTorch、MLX、ggml 和浏览器 WebGPU 等本地运行方式。"
         en: "Zyphra's ZONOS3-Mini multilingual TTS covering 43 languages including Mandarin, with zero-shot voice cloning and control over emotion, accent, pace and word emphasis; runs locally via PyTorch, MLX, ggml or in-browser WebGPU."
 
+      - repo: hehehai/AudioSmith
+        zh: "开源免费的 macOS Apple Silicon 本地文本转语音（TTS）与声音克隆桌面应用，全程离线生成旁白与角色配音。"
+        en: "Open-source offline macOS text-to-speech and voice cloning desktop app for Apple Silicon, built for local narration and character dubbing."
+
   - id: lipsync
     zh: "口型同步与对话视频"
     en: "Lip sync and talking video"
