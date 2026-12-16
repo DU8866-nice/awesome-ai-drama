@@ -53,7 +53,7 @@ flowchart TB
 - [Related lists](#related-lists)
 - [Contributing](#contributing)
 
-Legend: 🆕 created in the last 90 days　💤 no update for over a year　⭐ stars (as of 2026-12-14)
+Legend: 🆕 created in the last 90 days　💤 no update for over a year　⭐ stars (as of 2026-12-16)
 
 ## All-in-one drama studios
 
@@ -90,6 +90,7 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | Free, lightweight AI canvas for drama scripts, characters, storyboards, generation and editing, with ComfyUI, agents and MCP. | 487 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | Self-hostable AI drama workspace covering story, character assets, storyboards and generation. | 419 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film. | 256 | 2026-11 |
+| [banzhuan-drama-studio](https://github.com/sjzbh/banzhuan-drama-studio) 🆕 | Local-first novel-to-motion-comic workbench covering chapters, beats, director plans, cast references, storyboards, Seedream/Seedance video, line-level voice, ffmpeg assembly and quality gates, with a persistent job queue and an MCP server. | 0 | 2026-12 |
 
 ## Agent skills (script, storyboard, prompts)
 
@@ -216,7 +217,7 @@ The last mile after generation: transcription, translation for overseas release,
 | [SmartSub](https://github.com/buxuku/SmartSub) | Desktop app to transcribe, translate, dub and burn subtitles. | 6.3k | 2026-12 |
 | [SeedVR](https://github.com/ByteDance-Seed/SeedVR) | ByteDance SeedVR and SeedVR2, diffusion-based video restoration and upscaling. | 1.5k | 2026-01 |
 | [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | Practical frame interpolation for smoother motion. | 1.1k | 2026-08 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) 🆕 | Local open-source video editor (preview) where agents such as Claude Code or Codex rough-cut and caption on a multi-track timeline over MCP or CLI, then you refine the edit in the same desktop app. | 69 | 2026-12 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | Local open-source video editor (preview) where agents such as Claude Code or Codex rough-cut and caption on a multi-track timeline over MCP or CLI, then you refine the edit in the same desktop app. | 69 | 2026-12 |
 
 ## Narration, novel promos and short video
 
@@ -284,7 +285,7 @@ The fastest way to get footage without a local setup. Features and pricing chang
 |---|---|---:|---|
 | [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) 🆕 | Curated AI drama agent skills. | 3.5k | 2026-12 |
 | [awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | AI video production and social media tools. | 470 | 2026-12 |
-| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) 🆕 | Index of AI video production resources. | 87 | 2026-12 |
+| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) | Index of AI video production resources. | 87 | 2026-12 |
 
 ## Contributing
 
