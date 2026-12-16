@@ -96,6 +96,9 @@ categories:
       - repo: mangfufu/director-desk
         zh: "AI 短剧三维预演工具：用白模搭场景、安排角色走位、设计多机位路径和希区柯克变焦、手持抖动等运镜，批量导出参考视频和每场的视频提示词，内置 AI 助手，也能让 MCP Agent 直接改工程。"
         en: "3D previs tool for AI short dramas: block out sets and actor movement with grey-box assets, design multi-camera paths, dolly zooms and handheld shake, and batch-export reference videos with per-scene video prompts; a built-in assistant or an MCP agent can edit the project."
+      - repo: sjzbh/banzhuan-drama-studio
+        zh: "本地优先的小说转漫剧工作台：章节拆节拍、导演计划、角色定妆、分镜、Seedream/Seedance 视频、逐句配音、ffmpeg 合成与质量门禁，带持久任务队列和 MCP Server。"
+        en: "Local-first novel-to-motion-comic workbench covering chapters, beats, director plans, cast references, storyboards, Seedream/Seedance video, line-level voice, ffmpeg assembly and quality gates, with a persistent job queue and an MCP server."
 
   - id: skills
     zh: "Agent Skills（剧本 · 分镜 · 提示词）"

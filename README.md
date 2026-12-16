@@ -53,7 +53,7 @@ flowchart TB
 - [相关合集](#相关合集)
 - [参与贡献](#参与贡献)
 
-图例：🆕 近 90 天内新建　💤 超过一年没有更新　⭐ 星标数（2026-12-14 更新）
+图例：🆕 近 90 天内新建　💤 超过一年没有更新　⭐ 星标数（2026-12-16 更新）
 
 ## 一站式短剧 / 漫剧创作平台
 
@@ -90,6 +90,7 @@ flowchart TB
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | 免费轻量的 AI 无限画布，支持短剧剧本、角色、分镜、出图出视频和剪辑，集成 ComfyUI、Agent、MCP。 | 487 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | AI 漫剧与短剧创作工作台，覆盖故事创作、角色资产、分镜和出图出视频，支持本地部署。 | 419 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | 由 Codex、Claude Code 驱动的影像智能体，管理章节与分镜规划、角色场景道具资产，直到成片。 | 256 | 2026-11 |
+| [banzhuan-drama-studio](https://github.com/sjzbh/banzhuan-drama-studio) 🆕 | 本地优先的小说转漫剧工作台：章节拆节拍、导演计划、角色定妆、分镜、Seedream/Seedance 视频、逐句配音、ffmpeg 合成与质量门禁，带持久任务队列和 MCP Server。 | 0 | 2026-12 |
 
 ## Agent Skills（剧本 · 分镜 · 提示词）
 
@@ -216,7 +217,7 @@ flowchart TB
 | [SmartSub](https://github.com/buxuku/SmartSub) | 视频转字幕、翻译、AI 配音与声音克隆、字幕烧录的一站式桌面工具。 | 6.3k | 2026-12 |
 | [SeedVR](https://github.com/ByteDance-Seed/SeedVR) | 字节 SeedVR / SeedVR2，基于扩散模型的视频修复和超分。 | 1.5k | 2026-01 |
 | [Practical-RIFE](https://github.com/hzwer/Practical-RIFE) | 实用的视频补帧，提升流畅度。 | 1.1k | 2026-08 |
-| [CutVoke](https://github.com/frankShan001/CutVoke) 🆕 | 本地运行的开源剪辑软件（预览版），Claude Code、Codex 等 Agent 可通过 MCP 或 CLI 在多轨时间线上粗剪、加字幕，人再在同一个桌面应用里精修。 | 69 | 2026-12 |
+| [CutVoke](https://github.com/frankShan001/CutVoke) | 本地运行的开源剪辑软件（预览版），Claude Code、Codex 等 Agent 可通过 MCP 或 CLI 在多轨时间线上粗剪、加字幕，人再在同一个桌面应用里精修。 | 69 | 2026-12 |
 
 ## 解说、推文与短视频二创
 
@@ -284,7 +285,7 @@ flowchart TB
 |---|---|---:|---|
 | [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) 🆕 | AI 短剧 · 漫剧 Skill 精选（只收技能包）。 | 3.5k | 2026-12 |
 | [awesome-ai-media-cn](https://github.com/JuneYaooo/awesome-ai-media-cn) | AI 视频制作与自媒体运营工具合集。 | 470 | 2026-12 |
-| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) 🆕 | AI 视频生产资源索引。 | 87 | 2026-12 |
+| [awesome-ai-video](https://github.com/zhaotoday/awesome-ai-video) | AI 视频生产资源索引。 | 87 | 2026-12 |
 
 ## 参与贡献
 
