@@ -90,6 +90,7 @@ flowchart TB
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | 免费轻量的 AI 无限画布，支持短剧剧本、角色、分镜、出图出视频和剪辑，集成 ComfyUI、Agent、MCP。 | 491 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | AI 漫剧与短剧创作工作台，覆盖故事创作、角色资产、分镜和出图出视频，支持本地部署。 | 421 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | 由 Codex、Claude Code 驱动的影像智能体，管理章节与分镜规划、角色场景道具资产，直到成片。 | 246 | 2026-11 |
+| [drama-mesh](https://github.com/Zoybzo/drama-mesh) | Web 端短剧 / 漫剧制作工作台，支持局域网多人实时协作、角色场景道具资产库、分镜审片与 FFmpeg 成片导出。 | - | - |
 
 ## Agent Skills（剧本 · 分镜 · 提示词）
 
