@@ -96,6 +96,9 @@ categories:
       - repo: mangfufu/director-desk
         zh: "AI 短剧三维预演工具：用白模搭场景、安排角色走位、设计多机位路径和希区柯克变焦、手持抖动等运镜，批量导出参考视频和每场的视频提示词，内置 AI 助手，也能让 MCP Agent 直接改工程。"
         en: "3D previs tool for AI short dramas: block out sets and actor movement with grey-box assets, design multi-camera paths, dolly zooms and handheld shake, and batch-export reference videos with per-scene video prompts; a built-in assistant or an MCP agent can edit the project."
+      - repo: Zoybzo/drama-mesh
+        zh: "Web 端短剧 / 漫剧制作工作台，支持局域网多人实时协作、角色场景道具资产库、分镜审片与 FFmpeg 成片导出。"
+        en: "Web-based short-drama and motion-comic studio with LAN real-time collaboration, character, scene and prop asset libraries, storyboard review and FFmpeg export."
 
   - id: skills
     zh: "Agent Skills（剧本 · 分镜 · 提示词）"

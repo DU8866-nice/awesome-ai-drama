@@ -90,6 +90,7 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | Free, lightweight AI canvas for drama scripts, characters, storyboards, generation and editing, with ComfyUI, agents and MCP. | 491 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | Self-hostable AI drama workspace covering story, character assets, storyboards and generation. | 421 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film. | 246 | 2026-11 |
+| [drama-mesh](https://github.com/Zoybzo/drama-mesh) | Web-based short-drama and motion-comic studio with LAN real-time collaboration, character, scene and prop asset libraries, storyboard review and FFmpeg export. | - | - |
 
 ## Agent skills (script, storyboard, prompts)
 
