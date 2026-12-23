@@ -276,6 +276,7 @@ The fastest way to get footage without a local setup. Features and pricing chang
 | [Wan via Alibaba Cloud Model Studio](https://help.aliyun.com/zh/model-studio/video-generate-edit-model/) | Official API for Alibaba's Wan video models, including reference-to-video, editing and avatars. |
 | [PixVerse](https://pixverse.ai/) | AISHI Technology's video generation platform. |
 | [RunningHub](https://www.runninghub.ai/) | Cloud ComfyUI for running open video workflows without a local GPU, with an API. |
+| [MartLLM](https://martllm.com/docs/mcp) | Hosted API and MCP server aggregating 340+ image, video, music, speech and text models (including Kling, Seedance and Hailuo), for batch shot-by-shot stills and clips, dubbing and score; it quotes each call first and can cap the cost, media links expire so files must be downloaded, and there is no free tier. |
 
 ## Rules for publishing in mainland China
 

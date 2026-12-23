@@ -513,6 +513,11 @@ platforms:
     url: https://www.runninghub.ai/
     zh: "云端 ComfyUI，不用本地显卡也能跑开源视频工作流，可通过 API 调用。"
     en: "Cloud ComfyUI for running open video workflows without a local GPU, with an API."
+  - name: "MartLLM"
+    name_en: "MartLLM"
+    url: https://martllm.com/docs/mcp
+    zh: "托管 API 与 MCP 服务，聚合 340+ 图像、视频、音乐、语音和文本模型（含 Kling、Seedance、Hailuo 等），可以按镜头批量出图出片、做配音和配乐；调用前先报价，可设单次成本上限，媒体链接会过期需自行下载，无免费额度。"
+    en: "Hosted API and MCP server aggregating 340+ image, video, music, speech and text models (including Kling, Seedance and Hailuo), for batch shot-by-shot stills and clips, dubbing and score; it quotes each call first and can cap the cost, media links expire so files must be downloaded, and there is no free tier."
 
 compliance:
   - title_zh: "《人工智能生成合成内容标识办法》"

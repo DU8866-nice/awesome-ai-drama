@@ -276,6 +276,7 @@ flowchart TB
 | [万相（阿里云百炼 API）](https://help.aliyun.com/zh/model-studio/video-generate-edit-model/) | 阿里万相视频模型的官方 API，含文生视频、图生视频、参考生视频、视频编辑和数字人。 |
 | [PixVerse](https://pixverse.ai/) | 爱诗科技出品的视频生成平台。 |
 | [RunningHub](https://www.runninghub.ai/) | 云端 ComfyUI，不用本地显卡也能跑开源视频工作流，可通过 API 调用。 |
+| [MartLLM](https://martllm.com/docs/mcp) | 托管 API 与 MCP 服务，聚合 340+ 图像、视频、音乐、语音和文本模型（含 Kling、Seedance、Hailuo 等），可以按镜头批量出图出片、做配音和配乐；调用前先报价，可设单次成本上限，媒体链接会过期需自行下载，无免费额度。 |
 
 ## 合规与发布（中国大陆）
 
