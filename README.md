@@ -92,6 +92,8 @@ flowchart TB
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | 免费轻量的 AI 无限画布，支持短剧剧本、角色、分镜、出图出视频和剪辑，集成 ComfyUI、Agent、MCP。 | 517 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | AI 漫剧与短剧创作工作台，覆盖故事创作、角色资产、分镜和出图出视频，支持本地部署。 | 440 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | 由 Codex、Claude Code 驱动的影像智能体，管理章节与分镜规划、角色场景道具资产，直到成片。 | 243 | 2026-11 |
+| [opentv](https://github.com/nexu-io/opentv) | 本地优先的短剧 / 漫剧桌面工作台（macOS / Windows / Linux），内置 200 多个可替换角色、画风、配音和语言的短剧与漫剧模板，Codex、Claude Code 等 Agent 可通过 MCP 驱动剧本拆解、无限画布、关键帧、视频、口型和 FFmpeg 成片；可自带模型 Key。 | - | - |
+| [KomaSlate](https://github.com/xeronsh/KomaSlate) | 基于 DeepSeek Harness 的本地 AI 短片制作工作室：剧本拆解、角色锚点、分镜首帧、视频生成和单镜精修都保留版本，可锁定满意的镜头、A/B 对比和回退，内置 FFmpeg 调色转场与竖屏重构，导出 MP4、剪映草稿或 FCPXML。 | - | - |
 
 ## Agent Skills（剧本 · 分镜 · 提示词）
 
@@ -115,6 +117,7 @@ flowchart TB
 | [Micro-Drama-Skills](https://github.com/zhaihao118/Micro-Drama-Skills) | 用 Claude Skills 串起剧本、角色设计、分镜生成到视频提交的短剧自动化流程。 | 359 | 2026-02 |
 | [story-shot-agent](https://github.com/neopen/story-shot-agent) | 剧本分镜智能体，把任意格式剧本拆成镜头片段并生成跨片段一致的视频提示词。 | 260 | 2026-12 |
 | [Wan-skills](https://github.com/Wan-Video/Wan-skills) | 万相官方 Agent Skills，让智能体直接调用 Wan 的生成能力。 | 88 | 2026-04 |
+| [DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL) | 导演 Agent Skill：把剧本、一段文字或一张关键帧展开成完整拍摄方案，含节拍、走位、镜头表、关键帧和图生视频提示词、声音设计、剪辑时间线、连戏设定和按故障类型返修的质检流程，可叠加 44 种导演风格。 | - | - |
 
 ## 开源视频生成模型
 
@@ -141,6 +144,8 @@ flowchart TB
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 多模态视频生成模型。 | 621 | 2026-01 |
 | [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) 🆕 | Kandinsky 6.0 Video，3B 和 29B 两个尺寸的开源音视频联合生成模型，文生或图生 5 秒带同步音频（含口型）的视频，支持 Diffusers 和 ComfyUI。 | 372 | 2026-12 |
 | [hyperflow-h3-flash](https://github.com/Video-Rebirth/hyperflow-h3-flash) 🆕 | HyperFlow H3 Flash，把 MiniMax H3 压缩到约 14B 参数，4 至 8 步生成带立体声的视频，支持文生、首尾帧和多参考生成；提供 INT8 和 GGUF 权重（Q4 约 9 GB，24 GB 显卡可跑）和 ComfyUI 节点，权重沿用 MiniMax H3 社区许可。 | 280 | 2026-11 |
+| [MAGI-2](https://github.com/SandAI-org/MAGI-2) | Sand.ai 开源的 MAGI-2 音视频生成模型（总参数 4820 亿、每 token 激活约 270 亿），一次生成画面和声音，支持文生、首帧图生和图片 / 视频 / 音频多参考生成，输出 540p 或 720p；推理需要 8 张约 240 GB 显存的 GPU。 | - | - |
+| [tela](https://github.com/sfumato-ai/tela) | 不依赖 Python 的 C++ / CUDA 推理引擎，单个程序运行 MiniMax H3 参考生视频、首尾帧生视频（带声音）和 H3-Image，另含图像编辑和放大模型，支持 RTX 20 到 50 系显卡和低显存流式加载；BSL 1.1 许可，个人和年收入低于 100 万美元的团队可免费商用。 | - | - |
 
 ## 角色一致性与图像生成 / 编辑
 
@@ -174,6 +179,7 @@ flowchart TB
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | 多说话人长对话合成，零样本克隆，适合角色对白。 | 1.4k | 2026-12 |
 | [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) 🆕 | Ming-3.0-tts 语音合成模型，支持中英日韩等语言和四川话、粤语，可声音克隆、用文字描述设计音色、按情绪标签合成，tiny 版还能生成多人对话。 | 767 | 2026-11 |
 | [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) 🆕 | Zyphra 的 ZONOS3-Mini 多语种 TTS，覆盖含中文在内的 43 种语言，零样本声音克隆，可调情绪、口音、语速和逐词重音，提供 PyTorch、MLX、ggml 和浏览器 WebGPU 等本地运行方式。 | 518 | 2026-12 |
+| [mimvox](https://github.com/tarpetos/mimvox) | 本地运行的声音克隆桌面应用：用已有录音或现场朗读训练音色（也可零样本克隆），再用 70 种语言朗读任意文本、制作有声书，或把视频配成另一种语言；也能按描述设计新音色。个人使用免费，商用需购买授权。 | - | - |
 
 ## 口型同步与对话视频
 
@@ -189,6 +195,7 @@ flowchart TB
 | [echomimic_v3](https://github.com/antgroup/echomimic_v3) | 蚂蚁 EchoMimic V3，1.3B 参数的多模态人体动画。 | 1.2k | 2026-03 |
 | [ComplexSync](https://github.com/Playmate111/ComplexSync) | 趣丸科技的 ComplexSync（WACV 2027）视频对口型模型：保留原视频人物外观，按新音频重新生成嘴部，面向复杂画面；开源推理代码和 12 步、1 步两个权重，1 步版额外做了遮挡修复、速度快约一个数量级。 | 677 | 2026-12 |
 | [X-Dub](https://github.com/KlingAIResearch/X-Dub) | 可灵团队的 X-Dub，无需遮罩的视频对口型：给已有视频里的人物换一段音频并重新生成嘴型，目前只支持单人画面。 | 253 | 2026-08 |
+| [Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | 生数科技开源的 Vidu S3 实时视频模型：Avatar 用一张人像加驱动音频生成口型、表情和肢体动作同步的说话视频，Editing 用文字或参考图实时改视频里的外观、道具和场景；含推理代码、导演服务和浏览器客户端，多张消费级显卡可实时输出 1080p。 | - | - |
 
 ## 配乐与音效
 
@@ -262,6 +269,7 @@ flowchart TB
 | [awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | 主流图像 / 视频模型的可复制提示词，附真实输出和出处。 | 3.8k | 2026-12 |
 | [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) | Seedance 2.0 高质量提示词与资源，覆盖电影、动漫、广告等场景。 | 2.9k | 2026-12 |
 | [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | 有出处可查的 Seedance 提示词库，带跨模型复测和模板，中英日三语。 | 2.9k | 2026-12 |
+| [rea-toon](https://github.com/JuneYaooo/rea-toon) | rea-video 作者的短剧拆解工具，由 Agent 逐镜观看漫剧、真人剧或 AI 短剧，分析爆点、还原剧本和分镜脚本，输出可阅读的 HTML 页面和供 Agent 读取的 VIDEO.md；需要能看图的 Agent 或视觉模型，非商用许可。 | - | - |
 
 ## 商用模型与平台（非开源）
 

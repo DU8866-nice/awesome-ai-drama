@@ -102,6 +102,12 @@ categories:
       - repo: HaD0Yun/CozyClay
         zh: "浏览器里的开源 3D 预演工具：搭场景、给角色排动作、设计机位和剪辑点（也可以让 Agent 按描述搭建），导出给 AI 视频模型用的参考视频和逐镜提示词，或整条时间线的深度视频；一条 npx 命令即可启动。"
         en: "Open-source 3D previs studio in the browser: block a set, move characters and set camera moves and cuts (or let an agent build the scene from a description), then export a reference video with per-shot prompts or a depth pass of the timeline for AI video models; starts with one npx command."
+      - repo: nexu-io/opentv
+        zh: "本地优先的短剧 / 漫剧桌面工作台（macOS / Windows / Linux），内置 200 多个可替换角色、画风、配音和语言的短剧与漫剧模板，Codex、Claude Code 等 Agent 可通过 MCP 驱动剧本拆解、无限画布、关键帧、视频、口型和 FFmpeg 成片；可自带模型 Key。"
+        en: "Local-first desktop studio for short dramas and motion comics (macOS, Windows, Linux) with 200+ remixable templates where you swap cast, art style, voices and language; Codex, Claude Code and other agents drive script breakdown, the canvas, keyframes, video, lip sync and FFmpeg mastering over MCP; bring your own model keys."
+      - repo: xeronsh/KomaSlate
+        zh: "基于 DeepSeek Harness 的本地 AI 短片制作工作室：剧本拆解、角色锚点、分镜首帧、视频生成和单镜精修都保留版本，可锁定满意的镜头、A/B 对比和回退，内置 FFmpeg 调色转场与竖屏重构，导出 MP4、剪映草稿或 FCPXML。"
+        en: "Local AI short-film studio built on DeepSeek Harness: script breakdown, character anchors, first frames, video and per-shot fixes are all versioned so you can lock shots, compare takes A/B and roll back, with FFmpeg grading, transitions and vertical reframing and export to MP4, CapCut drafts or FCPXML."
 
   - id: skills
     zh: "Agent Skills（剧本 · 分镜 · 提示词）"
@@ -157,6 +163,9 @@ categories:
       - repo: zenstory-ai/oh-story-dsh
         zh: "DeepSeek Harness 创作插件，短剧漫剧工作台按集维护剧本、视觉设定、分镜和图片 / 视频提示词，在无限画布上管理参考图、关键帧和片段，配好 Key 后可调用 Seedance、MiniMax H3 等接口生成并合成成片；另有网文、小说改游戏和视频解说工作台。"
         en: "DeepSeek Harness plugin whose drama workbench keeps per-episode script, visual bible, shot list and image/video prompts, arranges references, keyframes and clips on an infinite canvas, and with your keys calls Seedance, MiniMax H3 and other APIs to generate and assemble the cut; also has novel, novel-to-game and video-recap workbenches."
+      - repo: wuwangzhang1216/DirectorSKILL
+        zh: "导演 Agent Skill：把剧本、一段文字或一张关键帧展开成完整拍摄方案，含节拍、走位、镜头表、关键帧和图生视频提示词、声音设计、剪辑时间线、连戏设定和按故障类型返修的质检流程，可叠加 44 种导演风格。"
+        en: "Director agent skill that expands a script, a passage of prose or a single keyframe into a production plan with beats, blocking, a shot list, keyframe and image-to-video prompts, a sound plan, an edit timeline, a continuity bible and a QC loop keyed to failure types, with 44 optional director-style overlays."
 
   - id: video-models
     zh: "开源视频生成模型"
@@ -221,6 +230,12 @@ categories:
       - repo: nihui/h3-ncnn-vulkan
         zh: "MiniMax H3 的 ncnn 实现，单个可执行文件通过 Vulkan 在 NVIDIA、AMD、Intel 和苹果显卡上推理，不依赖 CUDA、PyTorch 和 Python，支持文生、首尾帧和多参考生成带立体声的视频，以及 LoRA 和权重流式加载。"
         en: "ncnn port of MiniMax H3 as a standalone executable that runs on NVIDIA, AMD, Intel and Apple GPUs through Vulkan without CUDA, PyTorch or Python; supports text, first/last-frame and multi-reference generation with stereo audio, LoRAs and weight streaming."
+      - repo: SandAI-org/MAGI-2
+        zh: "Sand.ai 开源的 MAGI-2 音视频生成模型（总参数 4820 亿、每 token 激活约 270 亿），一次生成画面和声音，支持文生、首帧图生和图片 / 视频 / 音频多参考生成，输出 540p 或 720p；推理需要 8 张约 240 GB 显存的 GPU。"
+        en: "Sand.ai's open-weight MAGI-2 audio-video model (482B parameters, about 27B active per token) that generates picture and sound in one pass from text, a first frame or image, video and audio references at 540p or 720p; inference needs 8 GPUs with about 240 GB each."
+      - repo: sfumato-ai/tela
+        zh: "不依赖 Python 的 C++ / CUDA 推理引擎，单个程序运行 MiniMax H3 参考生视频、首尾帧生视频（带声音）和 H3-Image，另含图像编辑和放大模型，支持 RTX 20 到 50 系显卡和低显存流式加载；BSL 1.1 许可，个人和年收入低于 100 万美元的团队可免费商用。"
+        en: "Python-free C++ / CUDA engine that runs MiniMax H3 reference-to-video and first/last-frame video with audio plus H3-Image in a single binary, with image editing and upscalers, RTX 20 to 50 series support and low-VRAM weight streaming; BSL 1.1, free for individuals and teams under USD 1M in revenue."
 
   - id: consistency
     zh: "角色一致性与图像生成 / 编辑"
@@ -292,6 +307,9 @@ categories:
       - repo: leemysw/yovoice
         zh: "本地离线的音频创作桌面应用（macOS / Windows / Linux，基于 audio.cpp）：零样本声音克隆、按描述设计音色、调情绪语气，可导入文本或字幕给每句台词分配角色逐句配音，另有转写字幕和 ACE-Step / YuE2 歌曲生成，带 MCP；部分模型权重仅限非商用。"
         en: "Offline audio studio for macOS, Windows and Linux built on audio.cpp: zero-shot voice cloning, voice design from a description and emotion control, story dubbing that assigns a character to each line of an imported script or subtitle file, plus transcription and ACE-Step / YuE2 song generation, with an MCP server; some model weights are non-commercial only."
+      - repo: tarpetos/mimvox
+        zh: "本地运行的声音克隆桌面应用：用已有录音或现场朗读训练音色（也可零样本克隆），再用 70 种语言朗读任意文本、制作有声书，或把视频配成另一种语言；也能按描述设计新音色。个人使用免费，商用需购买授权。"
+        en: "Local desktop app for voice cloning: train a voice from existing recordings or a guided reading (or clone zero-shot), then speak any text in 70 languages, make audiobooks or dub a video into another language; it can also design new voices. Free for personal use, paid licence for commercial work."
 
   - id: lipsync
     zh: "口型同步与对话视频"
@@ -323,6 +341,9 @@ categories:
       - repo: Playmate111/ComplexSync
         zh: "趣丸科技的 ComplexSync（WACV 2027）视频对口型模型：保留原视频人物外观，按新音频重新生成嘴部，面向复杂画面；开源推理代码和 12 步、1 步两个权重，1 步版额外做了遮挡修复、速度快约一个数量级。"
         en: "ComplexSync from Quwan (WACV 2027), a video lip-sync model that keeps the person's look in existing footage and regenerates the mouth for new audio in complex scenes; inference code with 12-step and 1-step checkpoints, the latter adding occlusion restoration and running about ten times faster."
+      - repo: shengshu-ai/Vidu-S3
+        zh: "生数科技开源的 Vidu S3 实时视频模型：Avatar 用一张人像加驱动音频生成口型、表情和肢体动作同步的说话视频，Editing 用文字或参考图实时改视频里的外观、道具和场景；含推理代码、导演服务和浏览器客户端，多张消费级显卡可实时输出 1080p。"
+        en: "Shengshu's open Vidu S3 real-time video models: Avatar animates a portrait from driving audio with lip sync and body movement, and Editing changes appearance, props or surroundings in a video from text or reference images; ships inference code, a direction service and a browser client, streaming 1080p on several consumer GPUs."
 
   - id: audio
     zh: "配乐与音效"
@@ -472,6 +493,9 @@ categories:
       - repo: JuneYaooo/rea-video
         zh: "逐镜头拆解任意视频，判断每个镜头是实拍、AI 生成还是代码制作，为 AI 镜头反推提示词并给出复刻方案，输出 HTML 报告和供 Agent 读取的 VIDEO.md；README 提醒只学结构，不要搬运他人素材。"
         en: "Breaks any video down shot by shot, judging whether each shot was filmed, AI-generated or built in code, reverse-engineers prompts for AI shots and drafts a remake plan, with an HTML report and an agent-readable VIDEO.md; the README asks users to learn the structure rather than reuse others' footage."
+      - repo: JuneYaooo/rea-toon
+        zh: "rea-video 作者的短剧拆解工具，由 Agent 逐镜观看漫剧、真人剧或 AI 短剧，分析爆点、还原剧本和分镜脚本，输出可阅读的 HTML 页面和供 Agent 读取的 VIDEO.md；需要能看图的 Agent 或视觉模型，非商用许可。"
+        en: "Short-drama breakdown tool from the rea-video author: an agent watches a motion-comic, live-action or AI drama shot by shot to explain why it works and recover the script and shot script, writing HTML pages for you and a VIDEO.md for agents; needs a vision-capable agent or model, non-commercial licence."
 
 platforms_zh: "商用模型与平台（非开源）"
 platforms_en: "Commercial models and platforms (not open source)"

@@ -92,6 +92,8 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [AI-Canvas-tauri](https://github.com/Tenney95/AI-Canvas-tauri) | Free, lightweight AI canvas for drama scripts, characters, storyboards, generation and editing, with ComfyUI, agents and MCP. | 517 | 2026-12 |
 | [novelvids](https://github.com/Anning01/novelvids) | Self-hostable AI drama workspace covering story, character assets, storyboards and generation. | 440 | 2026-12 |
 | [Kinema](https://github.com/chillzhuang/Kinema) | Video agent driven by Codex or Claude Code that plans chapters and shots and manages assets through to the final film. | 243 | 2026-11 |
+| [opentv](https://github.com/nexu-io/opentv) | Local-first desktop studio for short dramas and motion comics (macOS, Windows, Linux) with 200+ remixable templates where you swap cast, art style, voices and language; Codex, Claude Code and other agents drive script breakdown, the canvas, keyframes, video, lip sync and FFmpeg mastering over MCP; bring your own model keys. | - | - |
+| [KomaSlate](https://github.com/xeronsh/KomaSlate) | Local AI short-film studio built on DeepSeek Harness: script breakdown, character anchors, first frames, video and per-shot fixes are all versioned so you can lock shots, compare takes A/B and roll back, with FFmpeg grading, transitions and vertical reframing and export to MP4, CapCut drafts or FCPXML. | - | - |
 
 ## Agent skills (script, storyboard, prompts)
 
@@ -115,6 +117,7 @@ Skill packs for Claude Code, Codex, DeepSeek Harness and similar agents, for peo
 | [Micro-Drama-Skills](https://github.com/zhaihao118/Micro-Drama-Skills) | Claude Skills that automate a micro-drama workflow from script and characters to storyboards and video jobs. | 359 | 2026-02 |
 | [story-shot-agent](https://github.com/neopen/story-shot-agent) | Agent that splits any script into shots and writes consistent text-to-video prompts across them. | 260 | 2026-12 |
 | [Wan-skills](https://github.com/Wan-Video/Wan-skills) | Official Wan agent skills for calling Wan generation from your agent. | 88 | 2026-04 |
+| [DirectorSKILL](https://github.com/wuwangzhang1216/DirectorSKILL) | Director agent skill that expands a script, a passage of prose or a single keyframe into a production plan with beats, blocking, a shot list, keyframe and image-to-video prompts, a sound plan, an edit timeline, a continuity bible and a QC loop keyed to failure types, with 44 optional director-style overlays. | - | - |
 
 ## Open video generation models
 
@@ -141,6 +144,8 @@ Video models with downloadable weights for local runs or ComfyUI. Without enough
 | [SkyReels-V3](https://github.com/SkyworkAI/SkyReels-V3) | SkyReels V3 multimodal video generation model. | 621 | 2026-01 |
 | [kandinsky-6](https://github.com/kandinskylab/kandinsky-6) 🆕 | Kandinsky 6.0 Video, open 3B and 29B models that generate 5-second clips with synchronized audio (including lip sync) from text or an image; works with Diffusers and ComfyUI. | 372 | 2026-12 |
 | [hyperflow-h3-flash](https://github.com/Video-Rebirth/hyperflow-h3-flash) 🆕 | HyperFlow H3 Flash, a MiniMax H3 compressed to about 14B parameters that renders video with stereo audio in 4 to 8 steps from text, first/last frames or references; ships INT8 and GGUF weights (Q4 about 9 GB, runs on 24 GB GPUs) and ComfyUI nodes, under the MiniMax H3 Community License. | 280 | 2026-11 |
+| [MAGI-2](https://github.com/SandAI-org/MAGI-2) | Sand.ai's open-weight MAGI-2 audio-video model (482B parameters, about 27B active per token) that generates picture and sound in one pass from text, a first frame or image, video and audio references at 540p or 720p; inference needs 8 GPUs with about 240 GB each. | - | - |
+| [tela](https://github.com/sfumato-ai/tela) | Python-free C++ / CUDA engine that runs MiniMax H3 reference-to-video and first/last-frame video with audio plus H3-Image in a single binary, with image editing and upscalers, RTX 20 to 50 series support and low-VRAM weight streaming; BSL 1.1, free for individuals and teams under USD 1M in revenue. | - | - |
 
 ## Character consistency and image generation
 
@@ -174,6 +179,7 @@ Character voices and narration. For multi-speaker dialogue, look at dialogue mod
 | [MOSS-TTSD](https://github.com/OpenMOSS/MOSS-TTSD) | Long-form multi-speaker dialogue synthesis with zero-shot cloning, good for character dialogue. | 1.4k | 2026-12 |
 | [Ming-3.0-tts](https://github.com/inclusionAI/Ming-3.0-tts) 🆕 | Ming-3.0-tts speech models covering Chinese, English, Japanese, Korean and more plus Sichuanese and Cantonese, with voice cloning, voice design from text, emotion tags and multi-speaker dialogue in the tiny model. | 767 | 2026-11 |
 | [ZONOS3-Mini](https://github.com/Zyphra/ZONOS3-Mini) 🆕 | Zyphra's ZONOS3-Mini multilingual TTS covering 43 languages including Mandarin, with zero-shot voice cloning and control over emotion, accent, pace and word emphasis; runs locally via PyTorch, MLX, ggml or in-browser WebGPU. | 518 | 2026-12 |
+| [mimvox](https://github.com/tarpetos/mimvox) | Local desktop app for voice cloning: train a voice from existing recordings or a guided reading (or clone zero-shot), then speak any text in 70 languages, make audiobooks or dub a video into another language; it can also design new voices. Free for personal use, paid licence for commercial work. | - | - |
 
 ## Lip sync and talking video
 
@@ -189,6 +195,7 @@ Make characters deliver their lines. InfiniteTalk and MultiTalk handle long and 
 | [echomimic_v3](https://github.com/antgroup/echomimic_v3) | Ant Group EchoMimic V3, 1.3B multimodal human animation. | 1.2k | 2026-03 |
 | [ComplexSync](https://github.com/Playmate111/ComplexSync) | ComplexSync from Quwan (WACV 2027), a video lip-sync model that keeps the person's look in existing footage and regenerates the mouth for new audio in complex scenes; inference code with 12-step and 1-step checkpoints, the latter adding occlusion restoration and running about ten times faster. | 677 | 2026-12 |
 | [X-Dub](https://github.com/KlingAIResearch/X-Dub) | X-Dub from the Kling team, mask-free visual dubbing that re-syncs a person's mouth in existing footage to new audio; single-person shots only for now. | 253 | 2026-08 |
+| [Vidu-S3](https://github.com/shengshu-ai/Vidu-S3) | Shengshu's open Vidu S3 real-time video models: Avatar animates a portrait from driving audio with lip sync and body movement, and Editing changes appearance, props or surroundings in a video from text or reference images; ships inference code, a direction service and a browser client, streaming 1080p on several consumer GPUs. | - | - |
 
 ## Music and sound effects
 
@@ -262,6 +269,7 @@ Copy what already works.
 | [awesome-image-video-prompts](https://github.com/ai-boost/awesome-image-video-prompts) | Copy-ready prompts for leading image and video models, with real outputs and sources. | 3.8k | 2026-12 |
 | [ZeroLu/awesome-seedance](https://github.com/ZeroLu/awesome-seedance) | High-fidelity Seedance 2.0 prompts and resources for film, anime and ads. | 2.9k | 2026-12 |
 | [LearnPrompt/awesome-seedance](https://github.com/LearnPrompt/awesome-seedance) | Source-traced Seedance prompt library with cross-model retests and templates in three languages. | 2.9k | 2026-12 |
+| [rea-toon](https://github.com/JuneYaooo/rea-toon) | Short-drama breakdown tool from the rea-video author: an agent watches a motion-comic, live-action or AI drama shot by shot to explain why it works and recover the script and shot script, writing HTML pages for you and a VIDEO.md for agents; needs a vision-capable agent or model, non-commercial licence. | - | - |
 
 ## Commercial models and platforms (not open source)
 
