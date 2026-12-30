@@ -58,8 +58,8 @@ categories:
         zh: "字字动画，免费的 AIGC 视频生成软件，主打 AI 短剧、AI 电影和小说推文。"
         en: "TypeTale, a free AIGC video app for AI dramas, films and novel-promo videos."
       - repo: ChrisChen667788/wind-comic
-        zh: "多 Agent 流水线，一行文字生成短剧：剧本、电影感分镜、角色一致的视频，模型供应商可替换。"
-        en: "Multi-agent pipeline from one line of text to a short drama with script, cinematic boards and character-consistent video; provider-agnostic."
+        zh: "可自部署的 AI 影视工作室：把台词剧本拆成镜头表，在 3D 舞台上排走位、试焦段，单独重拍某一镜并保持角色一致，最后剪出带字幕的成片；模型自选。"
+        en: "Self-hosted AI film studio that turns dialogue into a shot list, lets you rehearse blocking and lenses on a 3D stage, retake a single shot while keeping characters consistent, and cut a subtitled film; bring your own models."
       - repo: Swayingleaves/novanova-studio
         zh: "Agent 驱动的全流程平台，集出图出视频、无限画布、小说转短剧、3D 导演台于一体。"
         en: "Agent-driven platform with image and video generation, infinite canvas, novel-to-drama and a 3D director stage."
@@ -414,8 +414,8 @@ categories:
         zh: "视频翻译配音桌面工具（原 YouDub-webui）：语音识别、字幕翻译、逐句声音克隆、人声分离和混音渲染。"
         en: "Desktop app for video localization and dubbing (formerly YouDub-webui): transcription, subtitle translation, per-sentence voice cloning, vocal separation and mixing."
       - repo: Agions/sielmi
-        zh: "剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。"
-        en: "Multi-agent narrative and commentary platform that works with CapCut drafts."
+        zh: "sielmi（叙），多智能体影视叙事与解说桌面工作台，面向短剧二创、影视解说和高光混剪，可导出剪映草稿。"
+        en: "sielmi, a multi-agent desktop studio for drama recaps, film commentary and highlight edits that exports CapCut drafts."
       - repo: tyxben/AI_novel
         zh: "AI 创意工坊：多 Agent 长篇小说写作，并能把章节转成带角色定妆和多角色配音的 9:16 推文漫剧、多角色广播剧，也能一句灵感直接出短视频，提供 Web UI、CLI 和 MCP。"
         en: "AI creative workshop that writes long novels with a multi-agent pipeline and turns chapters into 9:16 motion-comic videos with character references and multi-voice narration, plus audio dramas and idea-to-video shorts; web UI, CLI and MCP."

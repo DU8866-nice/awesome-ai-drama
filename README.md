@@ -83,7 +83,7 @@ flowchart TB
 | [reveric](https://github.com/looplj/reveric) 🆕 | 幻界，Agent 驱动的桌面创作工作台，集小说与剧本编辑、分镜画布、3D 导演台和多轨剪辑于一体，模型用自己的 Key 接入。 | 1.3k | 2026-12 |
 | [StoryGen-Atelier](https://github.com/0xsline/StoryGen-Atelier) | 分镜与视频生成工具，用 Gemini 写分镜和出关键帧、Veo 生成过渡镜头、ffmpeg 拼接成片。 | 1.1k | 2026-12 |
 | [TypeTale](https://github.com/TypeTale/TypeTale) | 字字动画，免费的 AIGC 视频生成软件，主打 AI 短剧、AI 电影和小说推文。 | 950 | 2026-12 |
-| [wind-comic](https://github.com/ChrisChen667788/wind-comic) | 多 Agent 流水线，一行文字生成短剧：剧本、电影感分镜、角色一致的视频，模型供应商可替换。 | 787 | 2026-12 |
+| [wind-comic](https://github.com/ChrisChen667788/wind-comic) | 可自部署的 AI 影视工作室：把台词剧本拆成镜头表，在 3D 舞台上排走位、试焦段，单独重拍某一镜并保持角色一致，最后剪出带字幕的成片；模型自选。 | 787 | 2026-12 |
 | [TapCanvas](https://github.com/anymouschina/TapCanvas) | 面向 AI 影视和漫剧的 Agent 无限画布，剧本、角色场景、分镜、视频片段到成片都在一张画布上管理，有一键成片模式，可用 Docker 自部署并接入自己的模型 Key。 | 765 | 2026-12 |
 | [Nomi](https://github.com/aqm857886159/Nomi) | 本地优先的 AI 视频工作台，可接任意模型或本地 ComfyUI，让 Claude Code / Codex 通过 MCP 来执导，输出可编辑的时间线初剪。 | 722 | 2026-12 |
 | [Open-AI-Micro-Drama-Generator](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) | 多 Agent 微短剧生成器，编剧 → 分镜 → 关键帧 → 视频。 | 633 | 2026-11 |
@@ -233,7 +233,7 @@ flowchart TB
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 输入主题或关键词，一键生成高清短视频。 | 151.1k | 2026-12 |
 | [NarratoAI](https://github.com/linyqh/NarratoAI) | 用大模型一键生成解说并剪辑视频，适合影视和短剧解说。 | 12.3k | 2026-10 |
 | [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | 视频翻译配音桌面工具（原 YouDub-webui）：语音识别、字幕翻译、逐句声音克隆、人声分离和混音渲染。 | 6.1k | 2026-12 |
-| [sielmi](https://github.com/Agions/sielmi) | 剧枢，多智能体影视叙事与解说平台，可与剪映草稿互通。 | 480 | 2026-12 |
+| [sielmi](https://github.com/Agions/sielmi) | sielmi（叙），多智能体影视叙事与解说桌面工作台，面向短剧二创、影视解说和高光混剪，可导出剪映草稿。 | 480 | 2026-12 |
 | [AI_novel](https://github.com/tyxben/AI_novel) | AI 创意工坊：多 Agent 长篇小说写作，并能把章节转成带角色定妆和多角色配音的 9:16 推文漫剧、多角色广播剧，也能一句灵感直接出短视频，提供 Web UI、CLI 和 MCP。 | 281 | 2026-12 |
 
 ## ComfyUI 生态

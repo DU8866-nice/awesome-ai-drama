@@ -83,7 +83,7 @@ Open-source workspaces that take a novel or a one-line idea through script, char
 | [reveric](https://github.com/looplj/reveric) 🆕 | Reveric, an agent-driven desktop workspace combining novel and screenplay editors, a storyboard canvas, a 3D director stage and a multi-track editor, using your own model keys. | 1.3k | 2026-12 |
 | [StoryGen-Atelier](https://github.com/0xsline/StoryGen-Atelier) | Storyboard and video tool using Gemini for boards and frames, Veo for transition clips and ffmpeg for the final cut. | 1.1k | 2026-12 |
 | [TypeTale](https://github.com/TypeTale/TypeTale) | TypeTale, a free AIGC video app for AI dramas, films and novel-promo videos. | 950 | 2026-12 |
-| [wind-comic](https://github.com/ChrisChen667788/wind-comic) | Multi-agent pipeline from one line of text to a short drama with script, cinematic boards and character-consistent video; provider-agnostic. | 787 | 2026-12 |
+| [wind-comic](https://github.com/ChrisChen667788/wind-comic) | Self-hosted AI film studio that turns dialogue into a shot list, lets you rehearse blocking and lenses on a 3D stage, retake a single shot while keeping characters consistent, and cut a subtitled film; bring your own models. | 787 | 2026-12 |
 | [TapCanvas](https://github.com/anymouschina/TapCanvas) | Agent-driven infinite canvas for AI film and motion comics that keeps script, characters and scenes, storyboards, clips and the final cut on one canvas; includes a one-click film mode and Docker self-hosting with your own model keys. | 765 | 2026-12 |
 | [Nomi](https://github.com/aqm857886159/Nomi) | Local-first AI video workbench; bring any model or local ComfyUI and let Claude Code or Codex direct it over MCP into an editable first cut. | 722 | 2026-12 |
 | [Open-AI-Micro-Drama-Generator](https://github.com/Anil-matcha/Open-AI-Micro-Drama-Generator) | Multi-agent micro-drama generator, screenwriter to storyboard to frames to video. | 633 | 2026-11 |
@@ -233,7 +233,7 @@ For commentary videos, novel promos and highlight clips rather than full dramas.
 | [MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | Generates HD short videos from a topic or keyword. | 151.1k | 2026-12 |
 | [NarratoAI](https://github.com/linyqh/NarratoAI) | One-click AI narration and editing, suited to film and drama recaps. | 12.3k | 2026-10 |
 | [YouDub-Desktop](https://github.com/liuzhao1225/YouDub-Desktop) | Desktop app for video localization and dubbing (formerly YouDub-webui): transcription, subtitle translation, per-sentence voice cloning, vocal separation and mixing. | 6.1k | 2026-12 |
-| [sielmi](https://github.com/Agions/sielmi) | Multi-agent narrative and commentary platform that works with CapCut drafts. | 480 | 2026-12 |
+| [sielmi](https://github.com/Agions/sielmi) | sielmi, a multi-agent desktop studio for drama recaps, film commentary and highlight edits that exports CapCut drafts. | 480 | 2026-12 |
 | [AI_novel](https://github.com/tyxben/AI_novel) | AI creative workshop that writes long novels with a multi-agent pipeline and turns chapters into 9:16 motion-comic videos with character references and multi-voice narration, plus audio dramas and idea-to-video shorts; web UI, CLI and MCP. | 281 | 2026-12 |
 
 ## ComfyUI ecosystem
