@@ -258,6 +258,7 @@ flowchart TB
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) | ComfyUI 本地短剧工作台插件，支持长视频生成。 | 893 | 2026-12 |
 | [ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) | ComfyUI 节点包，逐帧跟踪 MiniMax H3 视频里的小脸，裁切放大后用 H3 重绘再贴回原片，改善远景、全景镜头里的人脸质量。 | 716 | 2026-12 |
 | [ComfyUI-H3-Continuity-Studio](https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio) 🆕 | ComfyUI 节点包，把 MiniMax H3 变成多镜头时间线：把前面片段的画面记忆带进后续镜头（换场景、换机位后也能延续），带俯视场景图、非破坏性剪辑、按区间局部重生成和故事写作辅助，另有抑制长链生成色偏的保护节点。 | 244 | 2026-12 |
+| [ComfyUI-Scenepond](https://github.com/lingozhi/ComfyUI-Scenepond) | ComfyUI 云端视频与 4K 图像节点包（MIT），附 6 套可导入工作流 JSON，涵盖 8 GB 低显存防 OOM 出片、45 秒口型同步对白、多参考图角色一致性及九宫格分镜短剧流程（需 Scenepond API Key）。 | - | - |
 
 ## 提示词与案例库
 
