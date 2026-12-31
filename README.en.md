@@ -258,6 +258,7 @@ The core of most local setups; nearly every open video, voice and lip-sync model
 | [comfyui-AICG3D](https://github.com/JGRFW/comfyui-AICG3D) | Local short-drama workspace plugin for ComfyUI with long-video generation. | 893 | 2026-12 |
 | [ComfyUI-H3-FaceRefine](https://github.com/Carasibana/ComfyUI-H3-FaceRefine) | ComfyUI nodes that track small faces in MiniMax H3 video frame by frame, crop and regenerate them with H3, then composite them back to fix faces in wide and distant shots. | 716 | 2026-12 |
 | [ComfyUI-H3-Continuity-Studio](https://github.com/KadoBOT/ComfyUI-H3-Continuity-Studio) 🆕 | ComfyUI node pack that turns MiniMax H3 into a multi-shot timeline, carrying visual memory from earlier clips into later shots across scene and camera changes, with top-down scene maps, non-destructive editing, range-based regeneration, story-writing helpers and a node that limits colour drift over long chains. | 244 | 2026-12 |
+| [ComfyUI-Scenepond](https://github.com/lingozhi/ComfyUI-Scenepond) | MIT-licensed ComfyUI node pack for cloud video and 4K image generation with 6 importable workflow JSONs covering 8 GB low-VRAM runs without OOM, 45 s lip-sync dialogue, multi-reference character consistency and 9-grid storyboard workflows (requires a Scenepond API key). | - | - |
 
 ## Prompt and case libraries
 
