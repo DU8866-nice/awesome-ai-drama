@@ -311,6 +311,10 @@ categories:
         zh: "本地运行的声音克隆桌面应用：用已有录音或现场朗读训练音色（也可零样本克隆），再用 70 种语言朗读任意文本、制作有声书，或把视频配成另一种语言；也能按描述设计新音色。个人使用免费，商用需购买授权。"
         en: "Local desktop app for voice cloning: train a voice from existing recordings or a guided reading (or clone zero-shot), then speak any text in 70 languages, make audiobooks or dub a video into another language; it can also design new voices. Free for personal use, paid licence for commercial work."
 
+      - repo: hehehai/AudioSmith
+        zh: "开源免费的 macOS Apple Silicon 本地文本转语音（TTS）与声音克隆桌面应用，全程离线生成旁白与角色配音。"
+        en: "Open-source offline macOS text-to-speech and voice cloning desktop app for Apple Silicon, built for local narration and character dubbing."
+
   - id: lipsync
     zh: "口型同步与对话视频"
     en: "Lip sync and talking video"
