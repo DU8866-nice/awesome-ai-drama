@@ -108,6 +108,9 @@ categories:
       - repo: xeronsh/KomaSlate
         zh: "基于 DeepSeek Harness 的本地 AI 短片制作工作室：剧本拆解、角色锚点、分镜首帧、视频生成和单镜精修都保留版本，可锁定满意的镜头、A/B 对比和回退，内置 FFmpeg 调色转场与竖屏重构，导出 MP4、剪映草稿或 FCPXML。"
         en: "Local AI short-film studio built on DeepSeek Harness: script breakdown, character anchors, first frames, video and per-shot fixes are all versioned so you can lock shots, compare takes A/B and roll back, with FFmpeg grading, transitions and vertical reframing and export to MP4, CapCut drafts or FCPXML."
+      - repo: yuanweizhang94-crypto/ywave-studio-kit
+        zh: "零依赖开源 AI 漫剧分镜工作台、断点续跑批量 CLI、11 工具 MCP Server 与 Agent Skill，支持浏览器编排分镜、锁脸出图、两段式视频生成、角色配音与后期超分，可对接任意 Open v1 兼容接口。"
+        en: "Zero-dependency open-source AI short-drama storyboard workbench, resumable batch CLI, 11-tool MCP server, and Agent Skill covering face-locked keyframes, two-stage video rendering, dubbing, and upscaling with any Open v1-compatible gateway."
 
   - id: skills
     zh: "Agent Skills（剧本 · 分镜 · 提示词）"
